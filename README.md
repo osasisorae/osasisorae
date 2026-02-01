@@ -1,70 +1,103 @@
 # Hi, I'm Osarenren Isorae 👋
 
-### **Exceptional Software Engineer | AI Architect | Founder**
+### **Technologist & Humanist | Author of The Spirit of Complexity | AI Engineer Building Liberatory Learning Systems**
 
 ---
 
-## 🚀 **My Mission: Building the Next Generation of Agentic AI**
+## 🌊 **My Mission: Building Technology That Serves Human Flourishing**
 
-I am a Lead AI Engineer with over 6 years of experience, specializing in architecting and deploying autonomous, production-ready AI systems. My journey is defined by a relentless pursuit of technical excellence, starting as a self-taught engineer with a Mechanical Engineering degree (UNN '19) and evolving into a recognized expert in the Agentic AI space.
+I architect AI systems with a deep commitment to **human-centric design**. With 6+ years as a Lead AI Engineer, I build tools that recognize human complexity rather than reduce it. My work spans from production-ready multi-agent systems to philosophical explorations of how technology can nurture—rather than control—human potential.
 
-**📍 Current Location:** Nigeria | **🎯 Next Destination:** Dubai, UAE
+**📍 Current:** Nigeria | **🎯 Next:** Dubai, UAE | **📚 Book:** The Spirit of Complexity (2024)
 
 ---
 
-## 🧠 **Core Expertise & Recent Highlights**
+## 🧭 **The Two Halves of My Work**
 
-| Area | Achievement | Impact |
+### **The Technical Half: AI Systems Engineering**
+| Area | Achievement | Philosophy in Action |
 | :--- | :--- | :--- |
-| **Agentic AI & LLMs** | **Exceptional Software Engineer (Mercor)** | Focused on behavioral observation and testing for **Claude Code**, working at the cutting edge of LLM performance and safety. |
-| **High-Performance Systems** | **Lead AI Architect (YC-Backed Fintech)** | Engineered a major architectural migration using **LangGraph** that resulted in a **25% reduction in query latency** for critical services. |
-| **Entrepreneurship** | **Founder, Vora.now** | Built an AI voice recruiter that automates the first-round interview process, demonstrating a strong product-minded approach to complex problems. |
-| **Data Science** | **Remote Data Scientist (Filerskeepers, Amsterdam)** | Developed recommendation scripts that significantly improved the research team's efficiency by directing them to high-retention data. |
+| **Agentic AI** | **Exceptional Software Engineer (Mercer)** | Testing LLM behavior with the understanding that models, like humans, learn in non-linear ways |
+| **High-Performance Systems** | **Lead AI Architect (YC Fintech)** | Migrated to LangGraph, recognizing that stateful, multi-agent systems better mirror human collaboration |
+| **Entrepreneurship** | **Founder, Vora.now** | Built AI that listens (voice interviews) rather than forcing forms, respecting human communication patterns |
+
+### **The Philosophical Half: Reimagining Learning**
+| Project | Status | Vision |
+| :--- | :--- | :--- |
+| **The Spirit of Complexity** | Published Book (2024) | A manifesto against standardized education, advocating for technology that adapts to human learning patterns |
+| **Spirit Framework** | Open Source Project | Building tools that help people discover their unique learning styles—not enforce standardized ones |
+| **Learning Pattern Research** | Community-Driven | Collecting and visualizing how minds naturally form connections |
 
 ---
 
-## 🛠️ **Open Source & Technical Contributions**
+## 🌱 **The Spirit Framework Initiative**
 
-I believe in contributing to the tools that power the future. My active contributions focus on the core libraries of the modern AI stack:
+> *"True learning, like the wind, cannot be controlled—only understood and nurtured."*
 
-*   **LangGraph:** Building resilient, stateful language agents as directed acyclic graphs.
-*   **LlamaIndex:** Enhancing data ingestion and retrieval strategies for RAG systems.
-*   **OpenBB:** Contributing to the open-source financial data platform for analysts and AI agents.
+**The Spirit Framework** is an open-source initiative exploring how technology can:
+- Recognize individual learning patterns without standardizing them
+- Create tools that scaffold natural understanding rather than imposing artificial structures
+- Build learning communities that evolve organically
 
-### **My Stack**
+**Current Focus:** Building pattern recognition tools that respect neurodiversity and cognitive individuality.
+
+**Join the Community:** [Discord](https://discord.gg/NQMMpyjd2e) | [Book Website](https://spiritframework.com)
+
+---
+
+## 🛠️ **Technical Contributions**
+
+I contribute to open-source projects that align with building more adaptable, human-friendly systems:
+
+*   **LangGraph:** Building resilient, stateful language agents
+*   **LlamaIndex:** Enhancing data ingestion for more intuitive information retrieval
+*   **OpenBB:** Contributing to transparent financial data tools
+*   **Spirit Framework:** Building tools for liberatory learning (coming soon)
+
+### **My Technical Stack**
 
 | Category | Technologies |
 | :--- | :--- |
 | **Languages** | Python (Expert), TypeScript, JavaScript, Go |
-| **AI/ML** | LangChain, LangGraph, LlamaIndex, TensorFlow, PyTorch, Hugging Face, RAG Architectures |
-| **Cloud & DevOps** | AWS, Docker, Kubernetes (Basic), CI/CD |
-| **Databases** | PostgreSQL, MongoDB (NoSQL), Redis |
+| **AI/ML** | LangChain, LangGraph, Transformers, PyTorch, RAG Architectures |
+| **Cloud & DevOps** | AWS, Docker, CI/CD, MLOps |
+| **Databases** | PostgreSQL, DynamoDB, Pinecone (Vector), Redis |
 
 ---
 
-## 🏆 **Awards & Founder Credentials**
+## 📚 **Author & Educator**
 
-My drive is fueled by a passion for innovation and a commitment to execution:
+**The Spirit of Complexity** (2024) explores the tension between standardized education systems and the natural ways minds learn. Drawing from my experiences in Nigeria's educational system and my work in AI, the book advocates for technology that serves human complexity rather than simplifying it.
 
-*   **YC Startup School Graduate (2025)**
-*   **Antler Founder Academy Graduate (2022-2023)**
-*   **Buildspace School Graduate (2023-2024)**
-*   **Certified ML Scientist (DataCamp 2022-2023)**
+**Talks & Workshops:** Available to speak on:
+- Human-centric AI design
+- Liberatory learning technologies
+- Building ethical edtech systems
+- The intersection of technical excellence and philosophical depth
 
-### **Hackathon Wins (Devpost)**
+---
 
+## 🏆 **Recognition & Journey**
+
+*   **Exceptional Software Engineer** at Mercer (LLM behavioral research)
+*   **YC Startup School Graduate** (2025)
+*   **Antler Founder Academy Graduate** (2022-2023)
+*   **Buildspace School Graduate** (2023-2024)
+*   **Certified ML Scientist** (DataCamp 2022-2023)
+
+### **Hackathon Wins**
 | Project | Award | Focus |
 | :--- | :--- | :--- |
-| **Atlassian AI Hackathon** | Regional Winner | AI-powered workflow automation and collaboration. |
-| **FloraExplorer** | Winner | Innovative biodiversity data gateway for Indonesia. |
-| **Daytwa Health** | Winner | Social justice-focused health platform bridging healthcare gaps. |
-| **Aurum Prop Firm** | Top Project | Algorithmic trading and financial modeling. |
+| **Atlassian AI Hackathon** | Regional Winner | AI for workflow automation |
+| **FloraExplorer** | Winner | Biodiversity & data accessibility |
+| **Daytwa Health** | Winner | Healthcare access through AI |
+| **Spirit Framework** | Featured Project | Learning pattern recognition |
 
 ---
 
-## 📈 **GitHub Stats**
+## 📈 **GitHub Activity**
 
-<!-- GitHub Stats Placeholder: You can replace this with dynamic badges from services like https://github.com/anuraghazra/github-readme-stats -->
+<!-- GitHub Stats Placeholder -->
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=osasisorae&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="Osarenren's GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=osasisorae&layout=compact&theme=dark&hide_border=true" alt="Top Languages" />
@@ -72,11 +105,19 @@ My drive is fueled by a passion for innovation and a commitment to execution:
 
 ---
 
-## 🤝 **Let's Connect**
+## 🤝 **Let's Connect & Collaborate**
 
-I am actively seeking a challenging **Lead AI Engineer** or **Senior Software Engineer** role in **Dubai**. I am ready to relocate immediately and bring my unique blend of technical depth and entrepreneurial drive to a visionary team.
+I'm seeking roles and collaborations where **technical excellence meets philosophical depth**—particularly in:
+- **Human-centric AI development**
+- **EdTech that respects learner diversity**
+- **Remote-first teams building meaningful technology**
 
-**Connect with me on [LinkedIn](https://www.linkedin.com/in/osarenren-isorae/)** or send me an email to discuss opportunities.
+**Currently open to:** Lead AI Engineer positions in Dubai, consulting on ethical AI systems, and partnerships with educators/researchers exploring learning patterns.
+
+**Connect with me:**
+- [LinkedIn](https://www.linkedin.com/in/osarenren-isorae/)
+- Email: osasisora@gmail.com
+- [Book Discussion](https://discord.gg/NQMMpyjd2e)
 
 ---
-*This profile is maintained by Osarenren Isorae.*
+*"We shape our tools, and thereafter our tools shape us." — Understanding this is the first step toward building better ones.*

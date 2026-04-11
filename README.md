@@ -1,103 +1,113 @@
-# Hi, I'm Osarenren Isorae 👋
+# Hi, I'm Osarenren Isorae
 
-### **Technologist & Humanist | Author of The Spirit of Complexity | AI Engineer Building Liberatory Learning Systems**
+**Founder, AI systems builder, and author of _The Spirit of Complexity_.**
 
----
+I build companies and products around AI, learning, infrastructure, and emerging-market opportunity. My work sits at the intersection of deep technical execution and long-horizon thinking: systems that are commercially real, operationally sound, and philosophically grounded.
 
-## 🌊 **My Mission: Building Technology That Serves Human Flourishing**
-
-I architect AI systems with a deep commitment to **human-centric design**. With 6+ years as a Lead AI Engineer, I build tools that recognize human complexity rather than reduce it. My work spans from production-ready multi-agent systems to philosophical explorations of how technology can nurture—rather than control—human potential.
-
-**📍 Current:** Nigeria | **🎯 Next:** Dubai, UAE | **📚 Book:** The Spirit of Complexity (2024)
+**Based in Nigeria. Open to travel, partnerships, and speaking.**
 
 ---
 
-## 🧭 **The Two Halves of My Work**
+## What I'm Building
 
-### **The Technical Half: AI Systems Engineering**
-| Area | Achievement | Philosophy in Action |
-| :--- | :--- | :--- |
-| **Agentic AI** | **Exceptional Software Engineer (Mercer)** | Testing LLM behavior with the understanding that models, like humans, learn in non-linear ways |
-| **High-Performance Systems** | **Lead AI Architect (YC Fintech)** | Migrated to LangGraph, recognizing that stateful, multi-agent systems better mirror human collaboration |
-| **Entrepreneurship** | **Founder, Vora.now** | Built AI that listens (voice interviews) rather than forcing forms, respecting human communication patterns |
+### PrysmAI
+**Control layer for production AI.**
 
-### **The Philosophical Half: Reimagining Learning**
-| Project | Status | Vision |
-| :--- | :--- | :--- |
-| **The Spirit of Complexity** | Published Book (2024) | A manifesto against standardized education, advocating for technology that adapts to human learning patterns |
-| **Spirit Framework** | Open Source Project | Building tools that help people discover their unique learning styles—not enforce standardized ones |
-| **Learning Pattern Research** | Community-Driven | Collecting and visualizing how minds naturally form connections |
+PrysmAI is focused on the problem behind modern AI adoption: once teams ship models into the real world, they need visibility, governance, security, and operational control.
 
----
+I’m building PrysmAI around:
+- AI observability and tracing
+- runtime governance and policy enforcement
+- secure proxy infrastructure for model access
+- agentic workflows for audit, debugging, and remediation
 
-## 🌱 **The Spirit Framework Initiative**
+### Spirit Framework
+**A long-term learning and human development initiative.**
 
-> *"True learning, like the wind, cannot be controlled—only understood and nurtured."*
+This is the intellectual and product direction behind my book, _The Spirit of Complexity_. It explores how technology can support human flourishing without flattening people into standardized systems.
 
-**The Spirit Framework** is an open-source initiative exploring how technology can:
-- Recognize individual learning patterns without standardizing them
-- Create tools that scaffold natural understanding rather than imposing artificial structures
-- Build learning communities that evolve organically
+### FutureX
+**A product and venture concept around investor onboarding and real-asset participation.**
 
-**Current Focus:** Building pattern recognition tools that respect neurodiversity and cognitive individuality.
-
-**Join the Community:** [Discord](https://discord.gg/NQMMpyjd2e) | [Book Website](https://spiritframework.com)
+FutureX is where I’m thinking through trust, access, storytelling, and infrastructure for structured investment experiences.
 
 ---
 
-## 🛠️ **Technical Contributions**
+## What I Optimize For
 
-I contribute to open-source projects that align with building more adaptable, human-friendly systems:
-
-*   **LangGraph:** Building resilient, stateful language agents
-*   **LlamaIndex:** Enhancing data ingestion for more intuitive information retrieval
-*   **OpenBB:** Contributing to transparent financial data tools
-*   **Spirit Framework:** Building tools for liberatory learning (coming soon)
-
-### **My Technical Stack**
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | Python (Expert), TypeScript, JavaScript, Go |
-| **AI/ML** | LangChain, LangGraph, Transformers, PyTorch, RAG Architectures |
-| **Cloud & DevOps** | AWS, Docker, CI/CD, MLOps |
-| **Databases** | PostgreSQL, DynamoDB, Pinecone (Vector), Redis |
+- Building products that can survive real usage, not just demo well
+- Finding durable business value inside technically hard problems
+- Designing systems for trust, especially where markets are fragmented or opaque
+- Creating tools that respect human complexity while still scaling operationally
 
 ---
 
-## 📚 **Author & Educator**
+## Builder Profile
 
-**The Spirit of Complexity** (2024) explores the tension between standardized education systems and the natural ways minds learn. Drawing from my experiences in Nigeria's educational system and my work in AI, the book advocates for technology that serves human complexity rather than simplifying it.
+I am strongest where these three things overlap:
 
-**Talks & Workshops:** Available to speak on:
-- Human-centric AI design
-- Liberatory learning technologies
-- Building ethical edtech systems
-- The intersection of technical excellence and philosophical depth
+### 1. Technical Depth
+- AI systems and LLM infrastructure
+- agentic systems
+- full-stack product engineering
+- backend architecture and reliability
 
----
+### 2. Product Judgment
+- identifying where user pain is real
+- translating abstract ideas into usable systems
+- shaping products for adoption, not just novelty
 
-## 🏆 **Recognition & Journey**
-
-*   **Exceptional Software Engineer** at Mercer (LLM behavioral research)
-*   **YC Startup School Graduate** (2025)
-*   **Antler Founder Academy Graduate** (2022-2023)
-*   **Buildspace School Graduate** (2023-2024)
-*   **Certified ML Scientist** (DataCamp 2022-2023)
-
-### **Hackathon Wins**
-| Project | Award | Focus |
-| :--- | :--- | :--- |
-| **Atlassian AI Hackathon** | Regional Winner | AI for workflow automation |
-| **FloraExplorer** | Winner | Biodiversity & data accessibility |
-| **Daytwa Health** | Winner | Healthcare access through AI |
-| **Spirit Framework** | Featured Project | Learning pattern recognition |
+### 3. Founder Mentality
+- comfort operating in ambiguity
+- bias toward shipping
+- ability to connect technical architecture to business outcomes
 
 ---
 
-## 📈 **GitHub Activity**
+## Current Themes
 
-<!-- GitHub Stats Placeholder -->
+- **AI infrastructure for serious teams**
+- **governance and trust layers for model deployment**
+- **human-centered learning systems**
+- **venture creation from Africa with global relevance**
+
+---
+
+## Selected Experience
+
+- Built and led AI systems in production environments
+- Worked on LLM behavior and evaluation as an **Exceptional Software Engineer** at Mercor
+- Founded and developed products across AI, education, and frontier-market contexts
+- **YC Startup School Graduate**
+- **Antler Founder Academy Graduate**
+- **Buildspace School Graduate**
+
+---
+
+## Why People Usually Reach Out
+
+- founder conversations around AI products
+- investor or operator discussions about what AI infrastructure businesses can become
+- advisory or technical architecture discussions
+- podcasts, talks, and workshops on AI, learning, and systems thinking
+
+---
+
+## Writing & Speaking
+
+I write and speak about:
+- what it takes to build AI systems that hold up in practice
+- governance, safety, and control in production AI
+- human-centered technology
+- learning, complexity, and the future of education
+- building from Africa with global ambition
+
+If you're hosting a summit, private event, founder gathering, podcast, or workshop, I'm open to the conversation.
+
+---
+
+## GitHub Activity
+
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=osasisorae&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="Osarenren's GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=osasisorae&layout=compact&theme=dark&hide_border=true" alt="Top Languages" />
@@ -105,19 +115,12 @@ I contribute to open-source projects that align with building more adaptable, hu
 
 ---
 
-## 🤝 **Let's Connect & Collaborate**
+## Connect
 
-I'm seeking roles and collaborations where **technical excellence meets philosophical depth**—particularly in:
-- **Human-centric AI development**
-- **EdTech that respects learner diversity**
-- **Remote-first teams building meaningful technology**
-
-**Currently open to:** Lead AI Engineer positions in Dubai, consulting on ethical AI systems, and partnerships with educators/researchers exploring learning patterns.
-
-**Connect with me:**
 - [LinkedIn](https://www.linkedin.com/in/osarenren-isorae/)
 - Email: osasisora@gmail.com
-- [Book Discussion](https://discord.gg/NQMMpyjd2e)
+- [Book / Spirit Framework Community](https://discord.gg/NQMMpyjd2e)
 
 ---
-*"We shape our tools, and thereafter our tools shape us." — Understanding this is the first step toward building better ones.*
+
+*"We shape our tools, and thereafter our tools shape us."*

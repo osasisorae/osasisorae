@@ -6,13 +6,13 @@ I build with coding agents every day, and I check what they ship.
 
 ## What I've built lately
 
-**[VowLock](https://vowlock.prysmai.io)** · live
+**[VowLock](https://vowlock.prysmai.io)** · live<br>
 Blocks unwanted content on Android phones, for people who want to stay with a choice they made. I built the Android apps, the backend, payments and the vendor tools, and moved the whole thing to AWS (Lambda, Aurora PostgreSQL, CloudFront).
 
-**Towpath** · [3-minute demo](https://youtu.be/0Cfo4h9EDXs)
+**Towpath** · [3-minute demo](https://youtu.be/0Cfo4h9EDXs)<br>
 An agent that moves a web app onto AWS. It reads the repo, writes the plan, tests it in a sandbox and builds in the customer's account. A person approves every change, and every action and its cost is logged. Built for the AWS MSP AI Hackathon 2026 with Strands Agents, Bedrock and AgentCore.
 
-**[Prysm AI Python SDK](https://github.com/osasisorae/prysmai-python)** · MIT
+**[Prysm AI Python SDK](https://github.com/osasisorae/prysmai-python)** · MIT<br>
 A Python SDK for tracing and governing AI model calls. Public code, if you want to read how I write.
 
 ## Experience
